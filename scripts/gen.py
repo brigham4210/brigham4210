@@ -163,14 +163,14 @@ text{{font-family:{MONO};font-size:13px;fill:#d6d6d6}}
     lately_y = py + 30 + len(about) * 18
     rt += (f'<text x="{rx}" y="{lately_y}"><tspan class="acc">›</tspan> nba-trade-impact <tspan class="dim">net rating after a trade</tspan></text>'
            f'<text x="{rx}" y="{lately_y + 18}"><tspan class="acc">›</tspan> Dream <tspan class="dim">a house of 3D rooms in the browser</tspan></text>')
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{Hh}" viewBox="0 0 {W} {Hh}" role="img" aria-label="A terminal window. A welcome panel for Brigham Chen, SDET at FamilySearch in Lehi, Utah, with a waving ASCII minifigure. Stack: Python, JavaScript, TypeScript, Kotlin, Flask."><title>Brigham Chen</title>
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{Hh}" viewBox="0 0 {W} {Hh}" role="img" aria-label="A terminal window. A welcome panel for Brigham Chen, SDET at FamilySearch, with a waving ASCII minifigure. Stack: Python, JavaScript, TypeScript, Kotlin, Flask."><title>Brigham Chen</title>
 <defs><clipPath id="win"><rect x="5" y="0" width="836" height="374" rx="12"/></clipPath><clipPath id="cmd"><rect class="cmdclip" x="58" y="38" width="0" height="20"/></clipPath></defs>
 <style>{css}</style>
 <g clip-path="url(#win)">
 <rect x="5" width="836" height="374" fill="{BG}"/>
 <rect x="5" width="836" height="30" fill="#161616"/>
 <circle cx="25" cy="15" r="5" fill="#ff5f57"/><circle cx="42" cy="15" r="5" fill="#febc2e"/><circle cx="59" cy="15" r="5" fill="#28c840"/>
-<text x="423" y="19" text-anchor="middle" class="dim" style="font-size:12px">brigham@lehi: ~</text>
+<text x="423" y="19" text-anchor="middle" class="dim" style="font-size:12px">brigham@familysearch: ~</text>
 <text x="30" y="53"><tspan class="acc">❯</tspan></text>
 <text x="48" y="53" class="dim">~</text>
 <g clip-path="url(#cmd)"><text x="62" y="53" class="w">claude</text></g>
@@ -180,7 +180,7 @@ text{{font-family:{MONO};font-size:13px;fill:#d6d6d6}}
 <text x="{px + 20}" y="{py + 4}"><tspan class="acc">✻</tspan> <tspan class="w">Welcome back, Brigham</tspan></text>
 <line x1="340" y1="{py + 16}" x2="340" y2="{py + ph - 16}" stroke="#2a2a2a"/>
 <g class="ball">{bsvg}</g>
-<text x="185" y="{py + ph - 22}" text-anchor="middle" class="dim">Brigham Chen · Lehi, UT</text>
+<text x="185" y="{py + ph - 22}" text-anchor="middle" class="dim">Brigham Chen · FamilySearch</text>
 </g>
 <g class="p" style="animation-delay:1.7s">{rt}</g>
 <g class="p" style="animation-delay:2.3s">
