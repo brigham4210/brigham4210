@@ -1,4 +1,4 @@
-<img src="assets/profile/hero.svg" width="100%" alt="A terminal window with a welcome panel for Brigham Chen, SDET at FamilySearch, and a waving ASCII minifigure. Stack: Python, JavaScript, TypeScript, Kotlin, Flask.">
+<img src="assets/profile/hero.svg" width="100%" alt="A terminal window with a welcome panel for Brigham Chen, SDET at FamilySearch, and a waving ASCII minifigure.">
 
 <p align="center"><a href="https://brigham4210.github.io">brigham4210.github.io</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/brigham-chen-pai-han">LinkedIn</a> &nbsp;·&nbsp; <a href="https://brigham4210.github.io/Dream/">Dream (live)</a></p>
 

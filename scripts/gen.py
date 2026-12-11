@@ -152,18 +152,15 @@ text{{font-family:{MONO};font-size:13px;fill:#d6d6d6}}
         ("the API layer up to the UI, and I build my own", ""),
         ("models, 3D web pieces and Android apps.", ""),
         ("", ""),
-        ("Stack", "acc b"),
-        ("Python · JavaScript · TypeScript · Kotlin · Flask", ""),
-        ("", ""),
         ("Lately", "acc b"),
     ]
     rx = 360
     rt = "".join(
-        f'<text x="{rx}" y="{py + 30 + i * 18}" class="{c}">{esc(t)}</text>' for i, (t, c) in enumerate(about))
-    lately_y = py + 30 + len(about) * 18
+        f'<text x="{rx}" y="{py + 50 + i * 18}" class="{c}">{esc(t)}</text>' for i, (t, c) in enumerate(about))
+    lately_y = py + 50 + len(about) * 18
     rt += (f'<text x="{rx}" y="{lately_y}"><tspan class="acc">›</tspan> nba-trade-impact <tspan class="dim">net rating after a trade</tspan></text>'
            f'<text x="{rx}" y="{lately_y + 18}"><tspan class="acc">›</tspan> Dream <tspan class="dim">a house of 3D rooms in the browser</tspan></text>')
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{Hh}" viewBox="0 0 {W} {Hh}" role="img" aria-label="A terminal window. A welcome panel for Brigham Chen, SDET at FamilySearch, with a waving ASCII minifigure. Stack: Python, JavaScript, TypeScript, Kotlin, Flask."><title>Brigham Chen</title>
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{Hh}" viewBox="0 0 {W} {Hh}" role="img" aria-label="A terminal window. A welcome panel for Brigham Chen, SDET at FamilySearch, with a waving ASCII minifigure."><title>Brigham Chen</title>
 <defs><clipPath id="win"><rect x="5" y="0" width="836" height="374" rx="12"/></clipPath><clipPath id="cmd"><rect class="cmdclip" x="58" y="38" width="0" height="20"/></clipPath></defs>
 <style>{css}</style>
 <g clip-path="url(#win)">
