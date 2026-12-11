@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="140" viewBox="0 0 211 140" role="img" aria-label="HobbyCards: Make hobby cards and swap them by tapping phones or a QR scan."><title>HobbyCards: Make hobby cards and swap them by tapping phones or a QR scan.</title>
+<defs><clipPath id="c"><rect width="201" height="136" rx="14"/></clipPath></defs>
+<style>.t{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#fff}.d{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11.5px;fill:#8c8c8c}.l{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:10.5px;fill:#6b6b6b}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.cd{animation:fl 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes fl{0%,35%{transform:scaleX(1)}50%{transform:scaleX(0)}65%,100%{transform:scaleX(1)}}.bk{animation:bk 3s steps(1) infinite}@keyframes bk{0%,49%{opacity:0}50%,100%{opacity:1}}.ft{animation:bk 3s steps(1) infinite reverse}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g transform="translate(5 0)" clip-path="url(#c)">
+<rect width="201" height="136" fill="#0e0e0e"/>
+<rect x=".5" y=".5" width="200" height="135" rx="14" fill="none" stroke="#222"/>
+<g><rect x="14" y="14" width="173" height="52" rx="8" fill="#161616"/><rect x="44" y="26" width="22" height="30" rx="3" fill="#1f1f1f" stroke="#333" transform="rotate(-10 55 41)"/><rect x="134" y="26" width="22" height="30" rx="3" fill="#1f1f1f" stroke="#333" transform="rotate(10 145 41)"/><rect x="78" y="17" width="44" height="46" rx="6" fill="#0a0a0a" stroke="#3a3a3a"/><g class="cd"><rect x="88" y="22" width="24" height="34" rx="3" fill="#1b1b1b" stroke="#f28c28"/><g class="ft"><circle cx="100" cy="35" r="5" fill="#f28c28" fill-opacity=".7"/><rect x="92" y="45" width="16" height="2" rx="1" fill="#777"/><rect x="94" y="50" width="12" height="2" rx="1" fill="#555"/></g><g class="bk"><path d="M93 27 L107 51 M107 27 L93 51" stroke="#f28c28" stroke-opacity=".5"/></g></g></g>
+<text x="14" y="88" class="t">HobbyCards</text>
+<text x="14" y="104" class="d">Make hobby cards and swap them</text><text x="14" y="119" class="d">by tapping phones or a QR scan.</text>
+<circle cx="142" cy="84" r="3.5" fill="#A97BFF"/>
+<text x="187" y="88" text-anchor="end" class="l">Kotlin</text>
+</g></svg>

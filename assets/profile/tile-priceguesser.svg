@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="140" viewBox="0 0 211 140" role="img" aria-label="PriceGuesser: Guess real Zillow listing prices. Flask web app + Android."><title>PriceGuesser: Guess real Zillow listing prices. Flask web app + Android.</title>
+<defs><clipPath id="c"><rect width="201" height="136" rx="14"/></clipPath></defs>
+<style>.t{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;fill:#fff}.d{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:11.5px;fill:#8c8c8c}.l{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:10.5px;fill:#6b6b6b}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}@keyframes roll{0%{transform:translateY(0)}100%{transform:translateY(-60px)}}.dg{animation:roll 2.4s steps(4) infinite}.pr{font-size:15px;fill:#fff}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g transform="translate(5 0)" clip-path="url(#c)">
+<rect width="201" height="136" fill="#0e0e0e"/>
+<rect x=".5" y=".5" width="200" height="135" rx="14" fill="none" stroke="#222"/>
+<g><rect x="14" y="14" width="173" height="52" rx="8" fill="#161616"/><path d="M30 46 L48 30 L66 46 L66 60 L30 60 Z" fill="none" stroke="#f28c28"/><rect x="44" y="50" width="8" height="10" fill="#f28c28" fill-opacity=".6"/><clipPath id="pc"><rect x="90" y="32" width="96" height="17"/></clipPath><g clip-path="url(#pc)"><g class="dg"><text x="96" y="46" class="m pr">$412,000</text><text x="96" y="61" class="m pr">$389,500</text><text x="96" y="76" class="m pr">$455,900</text><text x="96" y="91" class="m pr">$401,250</text><text x="96" y="106" class="m pr">$412,000</text></g></g></g>
+<text x="14" y="88" class="t">PriceGuesser</text>
+<text x="14" y="104" class="d">Guess real Zillow listing prices.</text><text x="14" y="119" class="d">Flask web app + Android.</text>
+<circle cx="142" cy="84" r="3.5" fill="#3572A5"/>
+<text x="187" y="88" text-anchor="end" class="l">Python</text>
+</g></svg>
